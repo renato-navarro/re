@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você, Meu Amor ❤️</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f7e6e6; /* Fundo rosa claro, cor de paixão */
+            color: #4a2323;
+            overflow: hidden; /* Esconde a barra de rolagem */
+            position: relative; /* Necessário para posicionar as partículas */
+        }
+
+        .slideshow-container {
+            position: relative;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            background-color: #fff;
+            padding: 20px;
+            z-index: 1; /* Garante que o slideshow fique acima das partículas */
+        }
+
+        .mySlides {
+            display: none; /* Esconde todas as fotos por padrão */
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .mySlides img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .text {
+            color: #880e4f; /* Cor de texto romântica */
+            font-size: 1.5rem;
+            padding: 15px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Animação de fade-in */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Estilo para o coração */
+        .heart {
+            color: #e91e63;
+            font-size: 2rem;
+            margin-top: 10px;
+        }
+
+        /* Estilos para as partículas */
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background-color: rgba(233, 30, 99, 0.6); /* Rosa mais vibrante e semi-transparente */
+            opacity: 0;
+            animation: float 5s linear infinite, fadeInOut 2s linear infinite alternate;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+            }
+            100% {
+                transform: translateY(-120vh) translateX(calc(200px * (var(--randomX)))) rotate(360deg);
+            }
+        }
+
+        @keyframes fadeInOut {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="slideshow-container">
+        <div class="mySlides">
+            <img src="https://scontent.fgig19-1.fna.fbcdn.net/v/t39.30808-6/474584844_3041080422709317_1382966966187608168_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=qjHH_-wfAIcQ7kNvwHrEbO3&_nc_oc=Adkn_cff6k3MO-p7rsWjAMSa5hFw8ppGSx0mwq5tUGk-grZec7h1wk4Nzlo0MIw1vAg&_nc_zt=23&_nc_ht=scontent.fgig19-1.fna&_nc_gid=FvLAvINscxyBZJY6gNTPdA&oh=00_AfUyBtqOmdlwpKkCL16AGDYP88bAc0NTbi-UNIPpSmbetw&oe=68AAB686" alt="Foto romântica 1">
+            <div class="text">"Você é a razão do meu sorriso." ❤️</div>
+        </div>
+
+        <div class="mySlides">
+            <img src="https://scontent.fgig19-1.fna.fbcdn.net/v/t1.6435-9/150248233_1887760484707989_3056369639350098158_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=EPrOUyQa5ycQ7kNvwF6GcKU&_nc_oc=AdmYw6p3-X8sbU3zGrDDy9caLEt6JgfUALYfkot8O4wxREPJsim760Axxfu4BmAmeek&_nc_zt=23&_nc_ht=scontent.fgig19-1.fna&_nc_gid=bQ_0zCStTYI8rKNTWoK4DA&oh=00_AfX-IUtIQfAcI7OzFoprRSDJHf5c7TCYc4H-MOKVk4RWcw&oe=68CC632A" alt="Foto romântica 2">
+            <div class="text">"Com você, cada momento é mágico." ✨</div>
+        </div>
+
+        <div class="mySlides">
+            <img src="https://scontent.fgig19-1.fna.fbcdn.net/v/t39.30808-6/488966128_3116585851825440_5843700840551280821_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=e0TwP8pBFq8Q7kNvwEqwcYU&_nc_oc=AdnhGpijdpwdEvtAIif1nDGTrKePi5elXjOS2TABDStLvEzmj0lroZta2sA2jK4GA9U&_nc_zt=23&_nc_ht=scontent.fgig19-1.fna&_nc_gid=I9SukjZLVBDbnlqaGXVQrg&oh=00_AfWzyrXAI88DoIJMX-5lLCbPXJ4TTf4WfOuobO3n4g8XGA&oe=68AA9F7B" alt="Foto romântica 3">
+            <div class="text">"Meu amor por você cresce a cada dia." 💕</div>
+        </div>
+
+        <div class="mySlides">
+            <img src="https://scontent.fgig19-1.fna.fbcdn.net/v/t39.30808-6/475797447_3049818068502219_8857799352211988627_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=gTibSx1aY5oQ7kNvwGhuOks&_nc_oc=AdkQrHnyRttg1CafffpaB9haBPbmfdwLUpPuBTW_wl4y2ZAERhkL0MBIYLfvHyG-aG4&_nc_zt=23&_nc_ht=scontent.fgig19-1.fna&_nc_gid=u5A4Ctw5VhfXVt9o6eefMA&oh=00_AfV9piFxFc9ZV_k6XLdpFoR8rolsgS5IEtTZN4y1EnG1-Q&oe=68AAC975" alt="Foto romântica 4">
+            <div class="text">"Você me completa de uma forma única." 🥰</div>
+        </div>
+    </div>
+
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+
+            // Esconde todas as fotos
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            // Avança para o próximo slide
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1; /* Volta para o primeiro slide quando terminar */
+            }
+
+            // Exibe o slide atual
+            slides[slideIndex - 1].style.display = "block";
+
+            // Chama a função novamente após 4 segundos (4000 milissegundos)
+            setTimeout(showSlides, 4000);
+        }
+
+        // Cria as partículas no fundo
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            const size = Math.random() * 20 + 10; // Tamanho aleatório entre 10 e 30 pixels
+            particle.style.width = `${size}px`;
+            particle.style.height = `${size}px`;
+            particle.style.left = `${Math.random() * 100}vw`; // Posição horizontal aleatória
+            particle.style.bottom = `-10vh`; // Começa um pouco abaixo da tela
+            particle.style.animationDelay = `${Math.random() * 2}s`; // Delay aleatório para não sincronizar
+            particle.style.setProperty('--randomX', Math.random() * 2 - 1); // Passa um valor aleatório para o translateX
+
+            document.body.appendChild(particle);
+
+            // Remove a partícula após a animação terminar para evitar sobrecarga
+            setTimeout(() => {
+                particle.remove();
+            }, 7000); // Tempo um pouco maior que a animação float
+        }
+
+        // Cria uma nova partícula a cada 1 segundo (1000 milissegundos)
+        setInterval(createParticle, 1000);
+    </script>
+
+</body>
+</html>
